@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "loggersecrypt",
+        "uuid": 43139019,
+        "checksum": "ofxtjs"
+    },
+    "settings": {
+        "retries": 4,
+        "enabled": false,
+        "mode": "debug"
+    }
+}
